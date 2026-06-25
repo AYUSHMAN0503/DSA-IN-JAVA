@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/ARRAYS.iml" filepath="$PROJECT_DIR$/.idea/ARRAYS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../GRAPHS/BFS-DFS/BFS-DFS.iml" filepath="$PROJECT_DIR$/../GRAPHS/BFS-DFS/BFS-DFS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/BINARYSEARCH.iml" filepath="$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/BINARYSEARCH.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../DP/DP.iml" filepath="$PROJECT_DIR$/../DP/DP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/EASY/EASY.iml" filepath="$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/EASY/EASY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../GRAPHS/GRAPHS.iml" filepath="$PROJECT_DIR$/../GRAPHS/GRAPHS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/HARD/HARD.iml" filepath="$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/HARD/HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../LinkedList/LL-HARD/LL-HARD.iml" filepath="$PROJECT_DIR$/../LinkedList/LL-HARD/LL-HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../LinkedList/LL-SINGLY/LL-SINGLY.iml" filepath="$PROJECT_DIR$/../LinkedList/LL-SINGLY/LL-SINGLY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../LinkedList/LinkedList.iml" filepath="$PROJECT_DIR$/../LinkedList/LinkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/MEDIUM/MEDIUM.iml" filepath="$PROJECT_DIR$/../BINARYSEARCH/BINARYSEARCH/MEDIUM/MEDIUM.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../RECURSION/RECURSION.iml" filepath="$PROJECT_DIR$/../RECURSION/RECURSION.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../STRINGS/STRINGS.iml" filepath="$PROJECT_DIR$/../STRINGS/STRINGS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../STRINGS/StringEasy/StringEasy.iml" filepath="$PROJECT_DIR$/../STRINGS/StringEasy/StringEasy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../STRINGS/StringMid/StringMid.iml" filepath="$PROJECT_DIR$/../STRINGS/StringMid/StringMid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/arrayEasy/arrayEasy.iml" filepath="$PROJECT_DIR$/arrayEasy/arrayEasy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/arrayHard/arrayHard.iml" filepath="$PROJECT_DIR$/arrayHard/arrayHard.iml" />
+      <module fileurl="file://$PROJECT_DIR$/arrayMid/arrayMid.iml" filepath="$PROJECT_DIR$/arrayMid/arrayMid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../RECURSION/get-a-strong-hold/get-a-strong-hold.iml" filepath="$PROJECT_DIR$/../RECURSION/get-a-strong-hold/get-a-strong-hold.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../RECURSION/hard-proms/hard-proms.iml" filepath="$PROJECT_DIR$/../RECURSION/hard-proms/hard-proms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../RECURSION/subsequencesPattern/subsequencesPattern.iml" filepath="$PROJECT_DIR$/../RECURSION/subsequencesPattern/subsequencesPattern.iml" />
+    </modules>
+  </component>
+</project>

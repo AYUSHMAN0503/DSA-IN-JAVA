@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/STRINGS.iml" filepath="$PROJECT_DIR$/.idea/STRINGS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StringEasy/StringEasy.iml" filepath="$PROJECT_DIR$/StringEasy/StringEasy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/StringMid/StringMid.iml" filepath="$PROJECT_DIR$/StringMid/StringMid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/string-hard/string-hard.iml" filepath="$PROJECT_DIR$/string-hard/string-hard.iml" />
+    </modules>
+  </component>
+</project>

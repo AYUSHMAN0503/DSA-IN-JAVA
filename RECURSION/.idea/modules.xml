@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/.idea/RECURSION.iml" filepath="$PROJECT_DIR$/.idea/RECURSION.iml" />
+      <module fileurl="file://$PROJECT_DIR$/get-a-strong-hold/get-a-strong-hold.iml" filepath="$PROJECT_DIR$/get-a-strong-hold/get-a-strong-hold.iml" />
+      <module fileurl="file://$PROJECT_DIR$/hard-proms/hard-proms.iml" filepath="$PROJECT_DIR$/hard-proms/hard-proms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/subsequencesPattern/subsequencesPattern.iml" filepath="$PROJECT_DIR$/subsequencesPattern/subsequencesPattern.iml" />
+    </modules>
+  </component>
+</project>

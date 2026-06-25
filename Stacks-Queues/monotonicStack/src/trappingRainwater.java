@@ -1,0 +1,31 @@
+//https://leetcode.com/problems/trapping-rain-water/
+//O(n) and O(1)
+
+import java.util.Stack;
+
+public class trappingRainwater {
+    public int trap(int[] height) {
+        int left = 0, right = height.length-1;
+        int leftMax = 0, rightMax = 0;
+        int trapped = 0;
+
+        while(left<right){
+            if(height[left]<= height[right]){
+                if(height[left]>=leftMax){
+                    leftMax = height[left];
+                } else {
+                    trapped += leftMax - height[left];
+                }
+                left++;
+            } else {
+                if(height[right] >= rightMax){
+                    rightMax = height[right];
+                } else{
+                    trapped += rightMax - height[right];
+                }
+                right--;
+            }
+        }
+        return trapped;
+    }
+}

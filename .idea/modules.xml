@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/GRAPHS/A-learning/A-learning.iml" filepath="$PROJECT_DIR$/GRAPHS/A-learning/A-learning.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/A.DynamicProg-BASIC/A.DynamicProg-BASIC.iml" filepath="$PROJECT_DIR$/DP/A.DynamicProg-BASIC/A.DynamicProg-BASIC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/BFS-DFS/BFS-DFS.iml" filepath="$PROJECT_DIR$/GRAPHSS/BFS-DFS/BFS-DFS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BIT-MANIPULATION/BIT-BASICS/BIT-BASICS.iml" filepath="$PROJECT_DIR$/BIT-MANIPULATION/BIT-BASICS/BIT-BASICS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BIT-MANIPULATION/BIT-HARD/BIT-HARD.iml" filepath="$PROJECT_DIR$/BIT-MANIPULATION/BIT-HARD/BIT-HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BIT-MANIPULATION/BIT-MANIPULATION.iml" filepath="$PROJECT_DIR$/BIT-MANIPULATION/BIT-MANIPULATION.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BIT-MANIPULATION/BIT-MID/BIT-MID.iml" filepath="$PROJECT_DIR$/BIT-MANIPULATION/BIT-MID/BIT-MID.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BinarySearchTree/BinarySearchTree.iml" filepath="$PROJECT_DIR$/BinarySearchTree/BinarySearchTree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-BASICS/DOUBLY-BASICS.iml" filepath="$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-BASICS/DOUBLY-BASICS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-LL.iml" filepath="$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-LL.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-PROBLEMS/DOUBLY-PROBLEMS.iml" filepath="$PROJECT_DIR$/LinkkedList/DOUBLY-LL/DOUBLY-PROBLEMS/DOUBLY-PROBLEMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP.iml" filepath="$PROJECT_DIR$/DP/DP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP-ON-SQUARES/DP-ON-SQUARES.iml" filepath="$PROJECT_DIR$/DP/DP-ON-SQUARES/DP-ON-SQUARES.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP-ONLIS/DP-ONLIS.iml" filepath="$PROJECT_DIR$/DP/DP-ONLIS/DP-ONLIS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP-STOCKS/DP-STOCKS.iml" filepath="$PROJECT_DIR$/DP/DP-STOCKS/DP-STOCKS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP-STRINGS/DP-STRINGS.iml" filepath="$PROJECT_DIR$/DP/DP-STRINGS/DP-STRINGS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/DP-SUBSEQUENCES/DP-SUBSEQUENCES.iml" filepath="$PROJECT_DIR$/DP/DP-SUBSEQUENCES/DP-SUBSEQUENCES.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/EASY/EASY.iml" filepath="$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/EASY/EASY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHS/GRAPHS.iml" filepath="$PROJECT_DIR$/GRAPHS/GRAPHS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/GRAPHSS.iml" filepath="$PROJECT_DIR$/GRAPHSS/GRAPHSS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GrreedyAlgorithms/GrreedyAlgorithms.iml" filepath="$PROJECT_DIR$/GrreedyAlgorithms/GrreedyAlgorithms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/HARD/HARD.iml" filepath="$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/HARD/HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HEAPS/HEAP-HARD/HEAP-HARD.iml" filepath="$PROJECT_DIR$/HEAPS/HEAP-HARD/HEAP-HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HEAPS/HEAP-MID/HEAP-MID.iml" filepath="$PROJECT_DIR$/HEAPS/HEAP-MID/HEAP-MID.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HEAPS/HEAPS.iml" filepath="$PROJECT_DIR$/HEAPS/HEAPS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/HEAPS/LEARNING/LEARNING.iml" filepath="$PROJECT_DIR$/HEAPS/LEARNING/LEARNING.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/LEETCODE+GFG.iml" filepath="$PROJECT_DIR$/.idea/LEETCODE+GFG.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/LL-BASICS/LL-BASICS.iml" filepath="$PROJECT_DIR$/LinkkedList/LL-BASICS/LL-BASICS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/LL-HARD/LL-HARD.iml" filepath="$PROJECT_DIR$/LinkkedList/LL-HARD/LL-HARD.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/LL-SINGLY/LL-SINGLY.iml" filepath="$PROJECT_DIR$/LinkkedList/LL-SINGLY/LL-SINGLY.iml" />
+      <module fileurl="file://$PROJECT_DIR$/LinkkedList/LinkkedList.iml" filepath="$PROJECT_DIR$/LinkkedList/LinkkedList.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/MCM-PARTITION-DP/MCM-PARTITION-DP.iml" filepath="$PROJECT_DIR$/DP/MCM-PARTITION-DP/MCM-PARTITION-DP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/MEDIUM/MEDIUM.iml" filepath="$PROJECT_DIR$/BINARYSEARCH/BINARYSEARCH/MEDIUM/MEDIUM.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/MST-DISJOINT-SET/MST-DISJOINT-SET.iml" filepath="$PROJECT_DIR$/GRAPHSS/MST-DISJOINT-SET/MST-DISJOINT-SET.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/OTHER-ALGO/OTHER-ALGO.iml" filepath="$PROJECT_DIR$/GRAPHSS/OTHER-ALGO/OTHER-ALGO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/OneD-DP/OneD-DP.iml" filepath="$PROJECT_DIR$/DP/OneD-DP/OneD-DP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/PRAC/PRAC.iml" filepath="$PROJECT_DIR$/GRAPHSS/PRAC/PRAC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/n-ary tree/PROBLEMS/PROBLEMS.iml" filepath="$PROJECT_DIR$/binaryTrees/n-ary tree/PROBLEMS/PROBLEMS.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/SHORTEST-PATH-ALGO/SHORTEST-PATH-ALGO.iml" filepath="$PROJECT_DIR$/GRAPHSS/SHORTEST-PATH-ALGO/SHORTEST-PATH-ALGO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SlidingWin-TwoPointers/SlidingWin-TwoPointers.iml" filepath="$PROJECT_DIR$/SlidingWin-TwoPointers/SlidingWin-TwoPointers.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stacks-Queues/Stacks-Queues.iml" filepath="$PROJECT_DIR$/Stacks-Queues/Stacks-Queues.iml" />
+      <module fileurl="file://$PROJECT_DIR$/STRINGS/StringEasy/StringEasy.iml" filepath="$PROJECT_DIR$/STRINGS/StringEasy/StringEasy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/STRINGS/StringMid/StringMid.iml" filepath="$PROJECT_DIR$/STRINGS/StringMid/StringMid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GRAPHSS/TOPO/TOPO.iml" filepath="$PROJECT_DIR$/GRAPHSS/TOPO/TOPO.iml" />
+      <module fileurl="file://$PROJECT_DIR$/DP/Two-ThreeD-GridDP/Two-ThreeD-GridDP.iml" filepath="$PROJECT_DIR$/DP/Two-ThreeD-GridDP/Two-ThreeD-GridDP.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ARRAYS/arrayEasy/arrayEasy.iml" filepath="$PROJECT_DIR$/ARRAYS/arrayEasy/arrayEasy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ARRAYS/arrayHard/arrayHard.iml" filepath="$PROJECT_DIR$/ARRAYS/arrayHard/arrayHard.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ARRAYS/arrayMid/arrayMid.iml" filepath="$PROJECT_DIR$/ARRAYS/arrayMid/arrayMid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stacks-Queues/basic/basic.iml" filepath="$PROJECT_DIR$/Stacks-Queues/basic/basic.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/binaryTrees.iml" filepath="$PROJECT_DIR$/binaryTrees/binaryTrees.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stacks-Queues/conversions/conversions.iml" filepath="$PROJECT_DIR$/Stacks-Queues/conversions/conversions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GrreedyAlgorithms/easy/easy.iml" filepath="$PROJECT_DIR$/GrreedyAlgorithms/easy/easy.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RECURSION/get-a-strong-hold/get-a-strong-hold.iml" filepath="$PROJECT_DIR$/RECURSION/get-a-strong-hold/get-a-strong-hold.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/hard/hard.iml" filepath="$PROJECT_DIR$/binaryTrees/hard/hard.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RECURSION/hard-proms/hard-proms.iml" filepath="$PROJECT_DIR$/RECURSION/hard-proms/hard-proms.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SlidingWin-TwoPointers/hardd/hardd.iml" filepath="$PROJECT_DIR$/SlidingWin-TwoPointers/hardd/hardd.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stacks-Queues/implementationProblems/implementationProblems.iml" filepath="$PROJECT_DIR$/Stacks-Queues/implementationProblems/implementationProblems.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BinarySearchTree/introductaryBasics/introductaryBasics.iml" filepath="$PROJECT_DIR$/BinarySearchTree/introductaryBasics/introductaryBasics.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/medium/medium.iml" filepath="$PROJECT_DIR$/binaryTrees/medium/medium.iml" />
+      <module fileurl="file://$PROJECT_DIR$/SlidingWin-TwoPointers/mid/mid.iml" filepath="$PROJECT_DIR$/SlidingWin-TwoPointers/mid/mid.iml" />
+      <module fileurl="file://$PROJECT_DIR$/GrreedyAlgorithms/mid-hard/mid-hard.iml" filepath="$PROJECT_DIR$/GrreedyAlgorithms/mid-hard/mid-hard.iml" />
+      <module fileurl="file://$PROJECT_DIR$/Stacks-Queues/monotonicStack/monotonicStack.iml" filepath="$PROJECT_DIR$/Stacks-Queues/monotonicStack/monotonicStack.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/n-ary tree/n-ary tree.iml" filepath="$PROJECT_DIR$/binaryTrees/n-ary tree/n-ary tree.iml" />
+      <module fileurl="file://$PROJECT_DIR$/BinarySearchTree/questions/questions.iml" filepath="$PROJECT_DIR$/BinarySearchTree/questions/questions.iml" />
+      <module fileurl="file://$PROJECT_DIR$/RECURSION/subsequencesPattern/subsequencesPattern.iml" filepath="$PROJECT_DIR$/RECURSION/subsequencesPattern/subsequencesPattern.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/traversals/traversals.iml" filepath="$PROJECT_DIR$/binaryTrees/traversals/traversals.iml" />
+      <module fileurl="file://$PROJECT_DIR$/binaryTrees/n-ary tree/traversalss/traversalss.iml" filepath="$PROJECT_DIR$/binaryTrees/n-ary tree/traversalss/traversalss.iml" />
+    </modules>
+  </component>
+</project>
