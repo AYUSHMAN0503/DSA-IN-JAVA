@@ -15,7 +15,7 @@ public class minimumBitFlips {
         int cnt = 0;
         for (int i = 0; i < 32; i++) {
             cnt += (num & 1);
-            num = num >> 1;
+            num = num >> 1; //right shift removes the last number..
         }
         return cnt;
     }

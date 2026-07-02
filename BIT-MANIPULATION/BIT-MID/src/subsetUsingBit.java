@@ -3,7 +3,7 @@
 import java.util.ArrayList;
 import java.util.List;
 
-public class subsetUsingBit {
+public class  subsetUsingBit {
     public List<List<Integer>> subsets(int[] nums){
         int n = nums.length;
         List<List<Integer>> result = new ArrayList<>();
