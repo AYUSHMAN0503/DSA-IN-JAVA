@@ -2,7 +2,6 @@
 //O(n square)
 
 import java.util.Stack;
-
 public class sortAStack {
     public Stack<Integer> sort(Stack<Integer> s){
         if(!s.isEmpty()){
@@ -12,7 +11,7 @@ public class sortAStack {
         }
         return s;
     }
-    //    // Helper function to insert element in sorted position
+    // Helper function to insert element in sorted position
     private void insertSorted(Stack<Integer> s, int element){
         if(s.isEmpty() || element>s.peek()){
             s.push(element);

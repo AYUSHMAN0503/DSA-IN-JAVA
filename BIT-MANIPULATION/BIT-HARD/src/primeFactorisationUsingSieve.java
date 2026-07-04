@@ -25,7 +25,10 @@ class Solution {
         }
     }
     static List<Integer> findPrimeFactors(int N) {
-        // code here
+        // Look up the smallest prime factor of N using spf[N].
+        //Add it to the answer.
+        //Divide N by its smallest prime factor.
+        //Repeat until N becomes 1.
         List<Integer> res = new ArrayList<>();
         while (N != 1) {
             res.add(spf[N]);

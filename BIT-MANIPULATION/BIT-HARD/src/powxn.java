@@ -4,7 +4,7 @@ public class powxn {
     public double myPow(double x, int n){
         double ans = 1.0;
         long number = n;
-
+        //changing neg to pos
         if(number<0){
             number = -1 * number;
         }
@@ -17,6 +17,7 @@ public class powxn {
                 number = number/2;
             }
         }
+        //rechanging the pos to neg, which was done earlier
         if(n<0) ans = (double)(1.0)/(double)(ans);
         return ans;
     }
