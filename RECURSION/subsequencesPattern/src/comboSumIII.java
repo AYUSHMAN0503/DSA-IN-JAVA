@@ -7,20 +7,21 @@ Each call adds/removes elements in O(1) time, and copying each valid list is O(k
 public class comboSumIII {
     public List<List<Integer>> combinationSum3(int k, int n) {
         List<List<Integer>> result = new ArrayList<>();
-        int[] validNums = {1,2,3,4,5,6,7,8,9};
-        backtrack(0, validNums, k, n, new ArrayList<>(), result);
+        backtrack(1, k, n, new ArrayList<>(), result);
         return result;
     }
-    private void backtrack(int index, int[] validNums, int k, int n, List<Integer> temp, List<List<Integer>> result){
-        if(n==0 && temp.size() == k){
+    private void backtrack(int num, int k, int target, List<Integer> temp, List<List<Integer>> result){
+        if(target == 0 && temp.size() == k){
             result.add(new ArrayList<>(temp));
             return;
         }
-        for (int i = index; i < validNums.length; i++) {
-            if(validNums[i]> n) break;
-            temp.add(validNums[i]);
-            backtrack(i+1, validNums, k-1,n-validNums[i], temp, result);
-            temp.remove(temp.size()-1);
+        if(num>9 || target<0 || temp.size()>k){
+            return;
         }
+        temp.add(num);
+        backtrack(num+1, k, target-num, temp, result);
+        temp.remove(temp.size()-1);
+        //not pick
+        backtrack(num+1, k, target, temp, result);
     }
 }
