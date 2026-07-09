@@ -19,7 +19,6 @@ public class nQueens {
             ans.add(temp);
             return;
         }
-
         for(int row = 0; row<n; row++){
             if(isSafe(row, col, board, n)){
                 board[row][col] = 'Q';

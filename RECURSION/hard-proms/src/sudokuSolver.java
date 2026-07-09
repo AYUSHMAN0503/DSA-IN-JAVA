@@ -11,10 +11,8 @@ public class sudokuSolver {
                     for(char c = '1'; c<='9'; c++){
                         if (isValid(board, i, j,c)){
                             board[i][j] =c; // place c
-
                             //recurse
                             if(sudokuSolver(board))return true;
-
                             //backtrack
                             board[i][j] = '.';
                         }
