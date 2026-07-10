@@ -1,15 +1,11 @@
 //https://leetcode.com/problems/rotate-array/
-
 import java.util.Arrays;
-
 /*[ A | B ]
 A = first (n - k) elements
 B = last k elements
-
 Result should be:
 [ B | A ]
 */
-
 public class RotateArray {
     public static void reverse(int[] nums, int i, int j){
         int li = i;

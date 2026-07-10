@@ -1,5 +1,6 @@
+import java.util.HashMap;
 
-// using two pointers
+// using two pointers : only work for positive values
 public class longestSubArrayWithSumK {
     public int longestSubarray(int[] nums, int k){
         int n = nums.length;
@@ -25,4 +26,28 @@ public class longestSubArrayWithSumK {
         }
         return maxLen;
     }
+}
+// prefix sum + hashmap for negative values inclusion too
+class Negative{
+    public int longesstSubArray(int[] arr, int k){
+        HashMap<Integer, Integer> map = new HashMap<>();
+        int prefixSum = 0;
+        int maxLen = 0;
+        for(int i =0; i<arr.length; i++){
+            prefixSum += arr[i];
+
+            if(prefixSum == k){
+                maxLen = i +1;
+            }
+            if(map.containsKey(prefixSum - k)){
+                int len = i-map.get(prefixSum-k);
+                maxLen = Math.max(maxLen, len);
+            }
+            if(!map.containsKey(prefixSum)){
+                map.put(prefixSum, i);
+            }
+        }
+        return maxLen;
+    }
+
 }
