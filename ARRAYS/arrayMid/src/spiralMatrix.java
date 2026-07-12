@@ -1,15 +1,11 @@
 //https://leetcode.com/problems/spiral-matrix/description/
-
 import java.util.*;
-import java.util.List;
 
 public class spiralMatrix {
     public List<Integer> spiralOrder(int[][] matrix) {
         List<Integer> ans = new ArrayList<>();
-
         int n = matrix.length; // rows
         int m = matrix[0]. length; // col
-
         int top = 0;
         int left = 0;
         int right = m-1;
