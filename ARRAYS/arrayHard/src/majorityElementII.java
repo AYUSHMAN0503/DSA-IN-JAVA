@@ -7,7 +7,7 @@ public class majorityElementII {
         int candidate2 = 0;
          int count1 = 0;
          int count2 = 0;
-        //s1 : find candidates
+        //s1 : find candidates : it basically finds 2 the eligible candidates
          for(int num: nums){
              if(num == candidate1){
                  count1++;
@@ -24,7 +24,7 @@ public class majorityElementII {
                  count2--;
              }
          }
-         //s2: verify candidates
+         //s2: verify candidates : isme actual verification hoti hai ki kon actually mai >n/3 times se jyada appear hua hai
          count1 =0;
          count2 = 0;
          for (int num: nums){

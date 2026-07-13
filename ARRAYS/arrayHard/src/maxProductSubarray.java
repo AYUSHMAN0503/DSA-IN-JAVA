@@ -24,3 +24,15 @@ public class maxProductSubarray {
         return maxProd;
     }
 }
+// Why do we swap when num < 0?
+// Multiplying by a negative number flips the sign:
+//   Positive × Negative -> Negative
+//   Negative × Negative -> Positive
+// Therefore:
+// - Previous currMax can become the new currMin.
+// - Previous currMin can become the new currMax.
+// Example:
+// currMax = 10, currMin = -20, num = -3
+// 10 × (-3)  = -30  (becomes minimum)
+// -20 × (-3) =  60  (becomes maximum)
+// Hence, swap currMax and currMin before updating them.
