@@ -9,7 +9,6 @@ public class sortLINKLIST {
         if(head == null || head.next == null){
             return head;
         }
-        
         // split into two halves
         ListNode mid = getMid(head);
         ListNode left = head;
@@ -36,8 +35,12 @@ public class sortLINKLIST {
             }
             tail = tail.next;
         }
-
-        tail.next = (l1 != null) ? l1 : l2;
+        // this means one list is over, the other one remains a bit
+        if(l1!= null ){
+            tail.next = l1;
+        } else{
+            tail.next = l2;
+        }
         return dummy.next;
     }
 

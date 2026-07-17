@@ -10,7 +10,7 @@ public class lengthOFLoop {
             slow = slow.next;
             fast = fast.next.next;
             if(slow == fast){
-                int cnt = 0;
+                int cnt = 1;
                 fast = fast.next;
                 while(slow!=fast){
                     cnt++;

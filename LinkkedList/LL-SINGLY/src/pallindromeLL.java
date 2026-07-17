@@ -3,8 +3,6 @@ import Imp.ListNode;
 
 import java.util.List;
 //O(n) and o(1)
-
-
 // SLOW AND FAST
 // FROM MID REVERSE THE LL
 //COMPARE TWO HALVES

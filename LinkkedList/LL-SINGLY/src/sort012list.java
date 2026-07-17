@@ -2,11 +2,9 @@ import Imp.ListNode;
 
 public class sort012list {
     public static ListNode sortList(ListNode head) {
-
         if (head == null || head.next == null) {
             return head;
         }
-
         // Dummy heads
         ListNode zeroD = new ListNode(-1);
         ListNode oneD = new ListNode(-1);
@@ -21,7 +19,6 @@ public class sort012list {
 
         // Step 1: Distribute nodes
         while (temp != null) {
-
             if (temp.val == 0) {
                 zero.next = temp;
                 zero = zero.next;
@@ -34,12 +31,10 @@ public class sort012list {
                 two.next = temp;
                 two = two.next;
             }
-
             temp = temp.next;
         }
 
         // Step 2: Connect lists
-
         zero.next = (oneD.next != null) ? oneD.next : twoD.next;
         one.next = twoD.next;
         two.next = null;
