@@ -24,15 +24,15 @@ public class copyListWithRandomPtr {
 
         // 3. Separate the two lists
         Node dummy = new Node(0);
-        Node copyCurr = dummy;
+        Node res = dummy;
         temp = head;
 
         while (temp != null) {
-            copyCurr.next = temp.next;
+            res.next = temp.next;
             temp.next = temp.next.next;
 
-            temp = temp.next;
-            copyCurr = copyCurr.next;
+            temp = temp.next; // temp.next = temp.next.next mai original list restore hui toh temp ko move krna pdega agle mai
+            res = res.next; // because uper vale res.next mai bs attach hi kia hai, move nii hue hai.
         }
 
         return dummy.next;

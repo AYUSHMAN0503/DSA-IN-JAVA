@@ -10,7 +10,6 @@ public class flatteningLL {
         if(root == null  || root.next == null){
             return root;
         }
-
         //recursively flatten the next list
         root.next = flatten(root.next);
         // merge current list with flattened next list
