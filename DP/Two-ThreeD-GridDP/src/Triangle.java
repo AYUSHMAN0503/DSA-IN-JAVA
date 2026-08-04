@@ -7,7 +7,6 @@ public class Triangle {
     public int minimumTotal(List<List<Integer>> triangle) {
         int n = triangle.size();
         int[][] dp = new int[n][n];
-
         // fill the bottom row as the base case
         //The bottom row is the base case because no moves are possible beyond it, so the minimum path sum from any bottom cell equals its own value.
         for (int j = 0; j < triangle.get(n-1).size(); j++) {

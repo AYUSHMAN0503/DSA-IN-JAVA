@@ -1,13 +1,14 @@
+import java.util.*;
 //https://leetcode.com/problems/minimum-path-sum/description/
 
 public class minPath {
     public int minPathSum(int[][] grid) {
-        int m = grid.length;
-        int n = grid[0].length;
-        int[][] dp= new int[m][n];
+        int n = grid.length;
+        int m = grid[0].length;
+        int[][] dp= new int[n][m];
 
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < m; j++) {
                 if(i==0 && j ==0){
                     dp[i][j] = grid[i][j];
                 } else{
@@ -23,37 +24,27 @@ public class minPath {
                 }
             }
         }
-        return dp[m-1][n-1];
+        return dp[n-1][m-1];
     }
+
     public int minPathSumMemoization(int[][] grid) {
-        int m = grid.length;
-        int n = grid[0].length;
-
-        int[][] dp = new int[m][n];
-        for (int i = 0; i < m; i++) {
-            for (int j = 0; j < n; j++) {
-                dp[i][j] = -1;
-            }
+        int n = grid.length;
+        int m = grid[0].length;
+        int[][] dp = new int[n][m];
+        for(int[] row:dp){
+            Arrays.fill(row, -1);
         }
-
-        return helper(m - 1, n - 1, grid, dp);
+        return logic(n-1, m-1, grid, dp);
     }
+    private int logic(int i, int j, int[][] grid, int[][] dp) {
+        if(i<0 || j<0) return (int)1e9;
 
-    private int helper(int i, int j, int[][] grid, int[][] dp) {
-        if (i < 0 || j < 0) return Integer.MAX_VALUE;
+        if(i == 0 && j == 0)return grid[0][0];
+        if(dp[i][j] != -1) return dp[i][j];
 
-        if (i == 0 && j == 0) return grid[0][0];
+        int left = grid[i][j] + logic(i, j-1, grid, dp);
+        int up = grid[i][j] + logic(i-1, j, grid, dp);
 
-        if (dp[i][j] != -1) return dp[i][j];
-
-        dp[i][j] = grid[i][j]
-                + Math.min(
-                helper(i - 1, j, grid, dp),
-                helper(i, j - 1, grid, dp)
-        );
-
-        return dp[i][j];
+        return dp[i][j] = Math.min(up,left);
     }
-
-
 }

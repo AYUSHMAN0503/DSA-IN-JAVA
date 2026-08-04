@@ -5,7 +5,6 @@ public class minMaxBST {
     class TreeNode {
         int val;
         TreeNode left, right;
-
         TreeNode(int value) {
             val = value;
             left = right = null;
@@ -30,3 +29,4 @@ public class minMaxBST {
 
     }
 }
+

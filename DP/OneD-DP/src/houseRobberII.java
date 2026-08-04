@@ -29,6 +29,7 @@ public class houseRobberII {
     }
     public int robMemoCaseTwo(int ind, int[] nums, int[] dp){
         if(ind<1) return 0;
+        if(ind == 0) return 0;
         if(ind == 1) return nums[1];
         if(dp[ind] != -1) return dp[ind];
         int pick = nums[ind] + robMemoCaseTwo(ind-2, nums,dp);

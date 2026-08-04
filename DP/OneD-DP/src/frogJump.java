@@ -47,7 +47,7 @@ public class frogJump {
     }
     public int frogMemoRecurse(int ind, int[] height, int[] dp){
         if(ind == 0) return 0;
-        if(dp[ind] == -1) return dp[ind];
+        if(dp[ind] != -1) return dp[ind];
         int twoStep = Integer.MAX_VALUE;
         int oneStep = frogMemoRecurse(ind-1, height, dp) + Math.abs(height[ind]- height[ind-1]);
         if(ind>1) twoStep = frogMemoRecurse(ind-2,height, dp) + Math.abs(height[ind]-height[ind-2]);
