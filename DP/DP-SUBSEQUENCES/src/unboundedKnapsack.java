@@ -26,24 +26,25 @@ public class unboundedKnapsack {
         }
         return dp[ind][capacity] = Math.max(notTaken, taken);
     }
-    static int knapSackTabu(int[]val, int[] wt, int capacity){
+    public int knapSackTabu(int val[], int wt[], int capacity) {
         int n = val.length;
-        int[][] dp = new int[n][capacity+1];
-        for (int i = 0; i < capacity; i++) {
-            dp[0][i] = ((int) i/wt[0]) * val[0];
+        int[][] dp = new int[n][capacity + 1];
+        for (int cap = 0; cap <= capacity; cap++) {
+            dp[0][cap] = (cap / wt[0]) * val[0];
         }
-        for (int ind = 1; ind<n; ind++){
-            for(int cap = 0; cap<= capacity; cap++){
-                int notTaken  = dp[ind-1][cap];
+        for (int ind = 1; ind < n; ind++) {
+            for (int cap = 0; cap <= capacity; cap++) {
+                int notTaken = dp[ind - 1][cap];
                 int taken = Integer.MIN_VALUE;
-                if(wt[ind]<=cap){
+                if (wt[ind] <= cap) {
                     taken = val[ind] + dp[ind][cap - wt[ind]];
                 }
                 dp[ind][cap] = Math.max(notTaken, taken);
             }
         }
-        return dp[n-1][capacity];
+        return dp[n - 1][capacity];
     }
+
     public int knapSackSpaceOptimized(int[] val, int[] wt, int capacity){
         int n = val.length;
         int[] prev = new int[capacity+1];

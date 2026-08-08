@@ -30,6 +30,8 @@ public class StocksIV {
         return dp[ind][buy][k]= profit;
     }
     public int maxProfitTabU(int k, int[] prices){
+        /*Meaning of one DP cell: dp[ind][buy][cap] means:
+        Maximum profit you can earn starting from day ind, given that your current state is buy and you have cap transactions remaining. */
         int n = prices.length;
         int[][][] dp = new int[n+1][2][k+1];
         int profit = 0;

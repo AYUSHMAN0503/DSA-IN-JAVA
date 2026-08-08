@@ -25,6 +25,11 @@ public class StocksII {
     }
 
     public int maxProfitTabu(int[] prices){
+        /*What does one cell mean?
+            Take
+            dp[3][0]=3
+            Meaning
+        Starting from day 3, while not owning a stock, the maximum profit you can still make is 3.*/
         int n = prices.length;
         long[][] dp = new long[n+1][2];
         dp[n][0] = dp[n][1] = 0;

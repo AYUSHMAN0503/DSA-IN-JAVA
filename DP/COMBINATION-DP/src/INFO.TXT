@@ -1,0 +1,33 @@
+SO IN THIS FOLDER I AM GOING TO SOLVE COMBINATION DP PROBLEMS. STRIVER A2Z WAS FAIRLY STRAIGHTFORWARD, ONE PATTERN IN DP. IN THIS I AM GOING TO SOLVE DP WHICH HAVE MULTIPLE DP PATTERNS LIKE COMBO.
+
+
+
+1. 474   Ones and Zeroes
+2. 1262  Greatest Sum Divisible by Three
+3. 2218  Maximum Value of K Coins From Piles
+4. 879   Profitable Schemes
+5. 1770  Maximum Score from Performing Multiplication Operations
+
+6. 1235  Maximum Profit in Job Scheduling
+7. 1458  Max Dot Product of Two Subsequences
+8. 1043  Partition Array for Maximum Sum
+9. 813   Largest Sum of Averages
+10. 1335 Minimum Difficulty of a Job Schedule
+
+11. 1937 Maximum Number of Points with Cost
+12. 1751 Maximum Number of Events That Can Be Attended II
+13. 1687 Delivering Boxes from Storage to Ports
+14. 956  Tallest Billboard
+15. 2312 Selling Pieces of Wood
+
+16. 1547 Minimum Cost to Cut a Stick
+17. 1278 Palindrome Partitioning III
+18. 1478 Allocate Mailboxes
+19. 312  Burst Balloons
+20. 1000 Minimum Cost to Merge Stones
+21. 664  Strange Printer
+22. 730  Count Different Palindromic Subsequences
+
+23. 1463 Cherry Pickup II
+24. 741  Cherry Pickup
+25. 546  Remove Boxes

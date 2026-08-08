@@ -25,7 +25,7 @@ public class partitionEqualSubsetSum {
         if(sum>nums[ind]){
             take = helper(ind-1,sum-nums[ind],nums,dp);
         }
-        dp[ind][sum] = (take || notTake)?1:0;
+        dp[ind][sum] = (take || notTake)?1:0; //// Convert the boolean result (take || notTake) into 1 (true) or 0 (false) for memoization.
         return dp[ind][sum] == 1;
     }
     public boolean canPartitionTabulation(int[] nums){
