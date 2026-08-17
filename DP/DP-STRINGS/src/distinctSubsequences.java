@@ -47,7 +47,7 @@ public class distinctSubsequences {
                 if(s.charAt(ind1-1) == t.charAt(ind2-1)){
                     dp[ind1][ind2] = (dp[ind1-1][ind2-1] + dp[ind1-1][ind2])%prime;
                 } else{
-                    dp[ind1][ind2] = dp[ind1-1][ind2];
+                    dp[ind1][ind2] = dp[ind1-1][ind2]; // because ind1 represents source and hum source se target bana rahe hai, hence we move source....
                 }
             }
         }

@@ -1,7 +1,10 @@
 //https://www.geeksforgeeks.org/problems/longest-common-substring1452/1
+/*LCS asks for the answer for the entire prefixes, so helper(n-1,m-1) is enough.
+Longest Common Substring asks for the best matching consecutive sequence ending at any pair of positions, so you need to consider every (i,j) endpoint.*/
+
 
 public class longestCommonSubstring {
-    public int longestCommonSubstr(String s1, String s2) {
+    public int longestCommonSubstrTabu(String s1, String s2) {
         int n = s1.length();
         int m = s2.length();
         int [][] dp = new int[n+1][m+1];

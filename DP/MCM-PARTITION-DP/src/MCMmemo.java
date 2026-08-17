@@ -12,7 +12,7 @@ public class MCMmemo {
         return f(arr, i ,j,dp);
     }
     static int f(int[]arr, int i , int j, int[][] dp){
-        if(i == j) return 0 ; // base case
+        if(i == j) return 0 ; // base case : it means we only have one case, so no multiplication possible here
         if(dp[i][j] != -1) return dp[i][j];
 
         int mini = Integer.MAX_VALUE;

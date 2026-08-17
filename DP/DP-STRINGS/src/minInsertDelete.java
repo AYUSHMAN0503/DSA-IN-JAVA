@@ -24,7 +24,7 @@ public class minInsertDelete {
         }
     }
     public int minDistance(String word1, String word2) {
-        int n = word2.length();
+        int n = word1.length();
         int m =word2.length();
         int[][] dp = new int[n+1][m+1]; // rightward shifted
 

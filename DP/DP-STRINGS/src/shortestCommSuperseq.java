@@ -3,6 +3,54 @@ import java.io.*;
 import java.util.*;
 
 public class shortestCommSuperseq {
+    public String shortestCommonSuperSequenceMemo(String str1, String str2){
+        int n = str1.length();
+        int m = str2.length();
+        int[][] dp = new int[n][m];
+        for(int[] row: dp){
+            Arrays.fill(row, -1);
+        }
+        helper(n-1, m-1, str1, str2, dp);
+        int i = n-1;
+        int j = m-1;
+        StringBuilder ansRev = new StringBuilder();
+        while(i>=0 && j>=0){
+            if(str1.charAt(i) == str2.charAt(j)){
+                ansRev.append(str1.charAt(i));
+                i--;
+                j--;
+            } // take character from string 1
+            else if ((i>0 ? helper(i-1, j, str1, str2,dp): 0)> (j>0 ? helper(i,j-1, str1, str2, dp): 0)){
+                ansRev.append(str1.charAt(i));
+                i--;
+            } // take character from string 2
+            else {
+                ansRev.append(str2.charAt(j));
+                j--;
+            }
+        }
+        while (i >= 0) {
+            ansRev.append(str1.charAt(i));
+            i--;
+        }
+        while (j >= 0) {
+            ansRev.append(str2.charAt(j));
+            j--;
+        }
+        return ansRev.reverse().toString();
+    }
+    static int helper(int ind1, int ind2, String str1, String str2, int[][] dp){
+        if(ind1<0 || ind2<0) return 0;
+        if(dp[ind1][ind2] != -1){
+            return dp[ind1][ind2];
+        }
+        if(str1.charAt(ind1) == str2.charAt(ind2)){
+            return dp[ind1][ind2] = 1 + helper(ind1-1, ind2-1, str1, str2, dp);
+        } else {
+            return dp[ind1][ind2] = Math.max(helper(ind1-1, ind2, str1, str2, dp), helper(ind1, ind2-1, str1, str2, dp));
+        }
+    }
+
     public String shortestCommonSupersequence(String str1, String str2) {
         int n = str1.length();
         int m = str2.length();

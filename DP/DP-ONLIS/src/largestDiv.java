@@ -2,7 +2,47 @@
 import java.util.*;
 
 public class largestDiv {
-    public List<Integer> largestDivisibleSubset(int[] nums) {
+    public List<Integer> largestDivisibleSubset(int[] nums){
+        int n = nums.length;
+        Arrays.sort(nums);
+        int[][] dp = new int[n][n+1];
+        for(int[] row:dp){
+            Arrays.fill(row, -1);
+        }
+//        int maxLen = helper(0, -1, nums, dp);
+        List<Integer> result = new ArrayList<>();
+        int ind = 0;
+        int prevInd = -1;
+        while(ind<n){
+            int notTake = helper(ind+1, prevInd, nums, dp);
+            int take = -1;
+            if(prevInd == -1 || nums[ind]%nums[prevInd] == 0){
+                take = 1+ helper(ind+1, ind, nums, dp);
+            }
+            if(take>=notTake){
+                result.add(nums[ind]);
+                prevInd = ind;
+            }
+            ind++;
+        }
+
+        return result;
+    }
+    private int helper(int ind, int prevInd, int[] nums, int[][] dp){
+        if(ind == nums.length){
+            return 0;
+        }
+        if(dp[ind][prevInd+1] != -1){
+            return dp[ind][prevInd+1];
+        }
+        int notTake = helper(ind+1, prevInd, nums, dp);
+        int take = 0;
+        if(prevInd == -1 || nums[ind]%nums[prevInd] == 0){
+            take = 1+ helper(ind+1, ind, nums, dp);
+        }
+        return dp[ind][prevInd+1] = Math.max(take, notTake);
+    }
+    public List<Integer> largestDivisibleSubsetTabu(int[] nums) {
         int n = nums.length;
         Arrays.sort(nums);
         int[] dp = new int[n];
