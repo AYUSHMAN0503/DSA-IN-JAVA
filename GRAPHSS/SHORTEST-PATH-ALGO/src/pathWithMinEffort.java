@@ -20,7 +20,7 @@ public class pathWithMinEffort {
 
         // Create a distance matrix with initially all the cells marked as
         // unvisited and the dist for source cell (0,0) as 0.
-        int[][] dist = new int[n][m];
+        int[][] dist = new int[n][m]; //dist[][] represents the minimum effort required to reach each cell from (0,0).
         for(int i = 0;i<n;i++) {
             for(int j = 0;j<m;j++) {
                 dist[i][j] = (int)(1e9);

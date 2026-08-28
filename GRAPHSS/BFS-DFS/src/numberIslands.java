@@ -2,6 +2,21 @@
 
 import java.util.*;
 public class numberIslands{
+    static int countIslands(char[][] grid){
+        int n = grid.length;
+        int m = grid[0].length;
+        boolean [][] vis = new boolean[n][m];
+        int islandCount = 0;
+        for(int i =0; i<n; i++){
+            for(int j = 0; j<m; j++){
+                if(grid[i][j] == '1' && !vis[i][j]){
+                    dfs(grid, vis, i, j, n, m);
+                    islandCount++;
+                }
+            }
+        }
+        return islandCount;
+    }
     static void dfs(char[][] grid, boolean[][] vis, int row, int col, int n, int m){
         vis[row][col] = true;
         //8-dir movement = use this for gfg
@@ -21,21 +36,7 @@ public class numberIslands{
             }
         }
     }
-    static int countIslands(char[][] grid){
-        int n = grid.length;
-        int m = grid[0].length;
-        boolean [][] vis = new boolean[n][m];
-        int islandCount = 0;
-        for(int i =0; i<n; i++){
-            for(int j = 0; j<m; j++){
-                if(grid[i][j] == '1' && !vis[i][j]){
-                    dfs(grid, vis, i, j, n, m);
-                    islandCount++;
-                }
-            }
-        }
-        return islandCount;
-    }
+
 }
 
 

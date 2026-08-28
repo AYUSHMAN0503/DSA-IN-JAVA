@@ -9,9 +9,13 @@ public class isGraphBipartite {
         int V = graph.length;
         int[] color = new int[V];
         Arrays.fill(color, -1);
-
+        /*
+            -1 = uncolored
+            0 = color 0
+            1 = color 1
+        */
         for (int i = 0; i < V; i++) {
-            if(color[i] == -1){
+            if(color[i] == -1){ // -1 means this node hasn't been assigned a color yet........
                 if(!dfs(i,0,color,graph)) return false;
             }
         }
@@ -19,11 +23,10 @@ public class isGraphBipartite {
     }
     private boolean dfs(int node, int col, int[] color, int[][] graph){
         color[node] = col;
-
         for( int it: graph[node]){
             // if uncolored
             if(color[it] == -1){
-                if( !dfs(node, 1-col, color, graph)) return false;
+                if(dfs(it, 1-col, color, graph) == false) return false;
             }
             else if(color[it] == col){ //previously colored and have the same color
                 return false;

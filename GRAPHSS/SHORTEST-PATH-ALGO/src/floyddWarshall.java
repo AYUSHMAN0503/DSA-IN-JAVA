@@ -9,29 +9,24 @@ public class floyddWarshall {
             for (int i = 0; i < n; i++) {
                 // j = destination node
                 for (int j = 0; j < n; j++) {
-                    if (dist[i][k] == INF || dist[k][j] == INF)
+                    if (dist[i][k] == INF || dist[k][j] == INF){
                         continue;
-                    dist[i][j] = Math.min(dist[i][j],
-                            dist[i][k] + dist[k][j]);
-
+                    }
+                    dist[i][j] = Math.min(dist[i][j], dist[i][k] + dist[k][j]);
                 }
             }
         }
     }
 
     public static void main(String[] args) {
-
         int n = 4;
-
         int[][] graph = {
                 {0,   5,  INF, 10},
                 {INF, 0,  3,   INF},
                 {INF, INF, 0,  1},
                 {INF, INF, INF, 0}
         };
-
         floydWarshall(graph, n);
-
         System.out.println("Shortest distance matrix:");
 
         for (int i = 0; i < n; i++) {

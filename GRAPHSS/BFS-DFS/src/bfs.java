@@ -4,27 +4,17 @@ import java.util.*;
 
 public class bfs {
     public ArrayList<Integer> bfsOfGraph(int V, ArrayList<ArrayList<Integer>> adj){
-        //V: total number of vertices (nodes).
-        //adj: adjacency list representing the graph.
-        //Returns a list of nodes in the order of BFS traversal.
 
-        ArrayList<Integer> bfs = new ArrayList<>();
-        boolean vis[] = new boolean[V];
+        ArrayList<Integer> ls = new ArrayList<>(); //Returns a list of nodes in the order of BFS traversal.
+        boolean[] vis = new boolean[V];
         Queue<Integer> q = new LinkedList<>();
-
-        //bfs: stores result of BFS traversal.
-        //vis[]: tracks which nodes are already visited (to avoid cycles or repeated visits).
-        //q: queue used for BFS (FIFO structure).
 
         q.add(0);
         vis[0] = true;
 
         while(!q.isEmpty()){
             Integer node = q.poll(); //poll(): Retrieves and removes the first element of the queue.
-
-
-            bfs.add(node); // Keep running until queue is empty.
-
+            ls.add(node);
             for (Integer it: adj.get(node)) {
                 if (!vis[it]) {
                     vis[it] = true;
@@ -32,7 +22,7 @@ public class bfs {
                 }
             }
         }
-        return bfs;
+        return ls;
     }
 
     public static void main(String[] args) {

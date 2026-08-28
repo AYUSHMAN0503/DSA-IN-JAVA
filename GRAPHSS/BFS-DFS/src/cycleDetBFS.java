@@ -42,8 +42,8 @@ public class cycleDetBFS {
                     /*Why this works 🧠
                     Because:
                     Visiting parent again → normal in undirected graph
-                    Visiting any other visited node → cycle exists
-                    return true;*/
+                    Visiting any other visited node → cycle exists*/
+                    return true;
                 }
             }
         }

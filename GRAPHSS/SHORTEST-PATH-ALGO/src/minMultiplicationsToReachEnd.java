@@ -20,10 +20,10 @@ public class minMultiplicationsToReachEnd {
 
         // Create a dist array to store the no. of multiplications to reach
         // a particular number from the start number.
-        int[] dist = new int[100000];
-        for(int i = 0;i<100000;i++) dist[i] = (int)(1e9);
+        int[] dist = new int[1000];
+        Arrays.fill(dist, (int)1e9);
         dist[start] = 0;
-        int mod = 100000;
+        int mod = 1000;
         int n = arr.length;
         // O(100000 * N)
 
@@ -44,7 +44,9 @@ public class minMultiplicationsToReachEnd {
 
                     // Whenever we reach the end number
                     // return the calculated steps
-                    if(num == end) return steps + 1;
+                    if(num == end) {
+                        return steps + 1;
+                    }
                     q.add(new Pair(num, steps + 1));
                 }
             }

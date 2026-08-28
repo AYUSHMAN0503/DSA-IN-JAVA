@@ -3,27 +3,25 @@
 import java.util.*;
 
 public class dfs {
-    public static void depthFirstSearch(int node, boolean vis[], ArrayList<ArrayList<Integer>> adj, ArrayList<Integer>ls) {
+    // function to return list of containing the dfs traversal of graph.
+    public ArrayList<Integer> dfsOfGraph(int V, ArrayList<ArrayList<Integer>> adj){
+        boolean[] vis = new boolean[V+1]; // vis = visited, also V = vertices
+        vis[0] = true;
+        ArrayList<Integer> ls = new ArrayList<>(); // ls = list
+        helper(0, vis, adj, ls);
+        return ls;
+    }
 
+    public static void helper(int node, boolean vis[], ArrayList<ArrayList<Integer>> adj, ArrayList<Integer>ls) {
         // making current node as visited
         vis[node] = true;
         ls.add(node);
-
         // getting neighbour nodes
         for (Integer it : adj.get(node)) {
             if(!vis[it]){
-                depthFirstSearch(it, vis, adj, ls);
+                helper(it, vis, adj, ls);
             }
         }
-    }
-
-    // function to return a list of containing the dfs traversal of the graph.
-    public ArrayList<Integer> dfsOfGraph(int V, ArrayList<ArrayList<Integer>> adj){
-        boolean vis[] = new boolean[V+1]; // vis = visited, also V = vertices
-        vis[0] = true;
-        ArrayList<Integer> ls = new ArrayList<>(); // ls = list
-        depthFirstSearch(0, vis, adj, ls);
-        return ls;
     }
     public static void main(String[] args) {
         ArrayList<ArrayList<Integer>> adj = new ArrayList<>();

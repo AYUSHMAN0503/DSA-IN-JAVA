@@ -8,8 +8,8 @@ public class cheapestFlights { // adjNode aur uska edge weight
         int first;
         int second;
         public Pair(int first,int second){
-            this.first = first;
-            this.second = second;
+            this.first = first; // first is destination node
+            this.second = second; // second is flight cost
         }
     }
     class Tuple { // stops, node, cost
