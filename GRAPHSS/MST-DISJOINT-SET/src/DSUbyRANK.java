@@ -9,7 +9,6 @@ public class DSUbyRANK  {
             parent.add(i);
         }
     }
-
     public int findUPar(int node){
         if(node == parent.get(node)){
             return node;

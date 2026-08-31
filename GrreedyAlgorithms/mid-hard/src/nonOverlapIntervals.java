@@ -12,10 +12,12 @@ public class nonOverlapIntervals {
         int lastEnd = intervals[0][1];
         for(int i =1; i<n; i++){
             if(intervals[i][0] >= lastEnd){
-                count++;
+                count++; //count in counting how many intervals we can keep!!!!!
                 lastEnd = intervals[i][1];
             }
         }
         return n-count;
+        /*intervals to remove = total intervals - intervals kept
+                    = n - count*/
     }
 }

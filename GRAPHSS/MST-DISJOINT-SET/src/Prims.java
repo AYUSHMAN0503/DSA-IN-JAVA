@@ -1,7 +1,6 @@
 import java.util.*;
 
 public class Prims {
-
     static class Pair {
         int node;
         int wt;
