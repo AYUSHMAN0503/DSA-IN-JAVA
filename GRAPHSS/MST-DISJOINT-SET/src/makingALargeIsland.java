@@ -6,6 +6,7 @@ public class makingALargeIsland {
     public int largestIsland(int[][] grid) {
         int n = grid.length;
         int m = grid[0].length;
+        //s1: connect all the connected islands
         DSUbySize ds = new DSUbySize(n*m);
         for(int row = 0; row<n; row++){
             for(int col =0; col<m ; col++){
@@ -31,7 +32,7 @@ public class makingALargeIsland {
                 if(grid[row][col] == 1) continue;
                 int[] dr = {-1,0,1,0};
                 int[] dc = {0,1,0,-1};
-                HashSet<Integer> set = new HashSet<>();
+                HashSet<Integer> set = new HashSet<>(); // counts elements belonging to island only once
                 for(int ind = 0; ind<4; ind++){
                     int nrow = row + dr[ind];
                     int ncol = col + dc[ind];
@@ -41,7 +42,7 @@ public class makingALargeIsland {
                         }
                     }
                 }
-                int sizeT = 0;
+                int sizeT = 0; //"How many 1s will be in the island if I turn this current 0 into 1?"
                 for(Integer parents: set){
                     sizeT+=ds.size.get(parents);
                 }

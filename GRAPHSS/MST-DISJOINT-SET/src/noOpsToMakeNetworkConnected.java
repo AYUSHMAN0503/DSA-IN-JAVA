@@ -13,23 +13,24 @@ class Solution {
     public int makeConnected(int n, int[][] connections) {
         if(connections.length < n - 1) return -1;
         DSUbySize ds = new DSUbySize(n);
-        int countExtra = 0;
+        int countExtra = 0; // extra cables that can be moved somewhere else
         for(int i = 0; i < connections.length; i++){
             int u = connections[i][0];
             int v = connections[i][1];
             if(ds.findUPar(u) == ds.findUPar(v)){
-                countExtra++;
+                countExtra++; //this is redundant / extra cable
             } else{
-                ds.UnionBySize(u, v);
+                ds.UnionBySize(u, v); // cable connects two previously separate components, so we merge them
             }
         }
+        // how many disconnected groups of computers are left!!
         int countComponents = 0;
         for(int i = 0; i < n; i++){
             if(ds.findUPar(i) == i){
                 countComponents++;
             }
         }
-        if(countExtra >= countComponents - 1){
+        if(countExtra >= countComponents - 1){ //Do I have enough spare cables to connect all the disconnected components?
             return countComponents - 1;
         }
         return -1;

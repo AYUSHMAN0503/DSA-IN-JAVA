@@ -2,54 +2,53 @@
 import java.util.*;
 import imp1.TreeNode;
 
-class Pairr<K,V>{
-    private K key;
-    private V value;
-    public Pairr(K key, V value){
-        this.key = key;
-        this.value = value;
-    }
-    public K getKey(){
-        return key;
-    }
-    public V getValue(){
-        return value;
-    }
-}
-
 public class verticallOrder {
+    class Pair{
+        TreeNode node; int vertical; int level;
+        Pair(TreeNode node, int vertical, int level){
+            this.node = node;
+            this.vertical = vertical;
+            this.level = level;
+        }
+    }
     public List<List<Integer>> verticalTraversal(TreeNode root) {
-        Map<Integer,Map<Integer, PriorityQueue<Integer>>> nodes = new TreeMap<>();
+        Map<Integer, Map<Integer, PriorityQueue<Integer>>> nodes = new TreeMap<>();
+        Queue<Pair> q = new LinkedList<>();
+        q.offer(new Pair(root, 0,0));
+        while(!q.isEmpty()){
+            Pair curr = q.poll();
+            TreeNode node = curr.node;
+            int vertical = curr.vertical;
+            int level = curr.level;
 
-        Queue<Pairr<TreeNode, Pairr<Integer,Integer>>> todo = new LinkedList<>();
-        todo.add(new Pairr<>(root, new Pairr<>(0,0))); // node at (0,0)
-
-        while(!todo.isEmpty()){
-            Pairr<TreeNode, Pairr<Integer,Integer>> p = todo.poll();
-            TreeNode node = p.getKey();
-            int x = p.getValue().getKey(); // ye verical hai
-            int y = p.getValue().getValue(); // ye level hai
-
-            nodes.computeIfAbsent(x,k -> new TreeMap<>()).computeIfAbsent(y,k -> new PriorityQueue<>()).add(node.val);
-            /*nodes is a TreeMap<Integer, TreeMap<Integer, PriorityQueue<Integer>>>
-             x is the vertical line, y is the level
-            You're ensuring that nodes[x][y] exists before inserting node.val */
-            if(node.left != null){
-                todo.add(new Pairr<>(node.left, new Pairr<>(x-1, y+1)));
+            //create verical map if it doesn't exist
+            if(!nodes.containsKey(vertical)){
+                nodes.put(vertical, new TreeMap<>());
             }
-            if(node.right != null){
-                todo.add(new Pairr<>(node.right, new Pairr<>(x+1,y+1)));
+            // create pq if level doesn't exist
+            if(!nodes.get(vertical).containsKey(level)){
+                nodes.get(vertical).put(level, new PriorityQueue<>());
+            }
+            //add value
+            nodes.get(vertical).get(level).offer(node.val);
+            //left child
+            if(node.left != null){
+                q.offer(new Pair(node.left, vertical-1, level+1));
+            }
+            //right child
+            if(node.right!= null){
+                q.offer(new Pair(node.right, vertical+1,level+1));
             }
         }
-        List<List<Integer>>ans = new ArrayList<>();
+        List<List<Integer>> ans = new ArrayList<>();
         for(Map<Integer, PriorityQueue<Integer>> levelMap: nodes.values()){
-            List<Integer> col = new ArrayList<>();
-            for(PriorityQueue<Integer> pq: levelMap.values()){
-                while(!pq.isEmpty()){
-                    col.add(pq.poll());
+            List<Integer> column = new ArrayList<>();
+            for(PriorityQueue<Integer> pq : levelMap.values()){
+                while (!pq.isEmpty()){
+                    column.add(pq.poll());
                 }
             }
-            ans.add(col);
+            ans.add(column);
         }
         return ans;
     }

@@ -45,6 +45,7 @@ class burningTree {
                     queue.offer(curr.right);
                     visited.add(curr.right);
                 }
+                // helps us go up for burning!!
                 Node parent = parentMap.get(curr);
                 if (parent != null && !visited.contains(parent)) {
                     burnedNewNode = true;

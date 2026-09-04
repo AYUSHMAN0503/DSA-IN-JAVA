@@ -10,10 +10,10 @@ public class swinInRisingWater {
 
         for(int i =0; i<n; i++){
             for(int j =0; j<n; j++){
-                cells.add(new int[]{grid[i][j], i , j});
+                cells.add(new int[]{grid[i][j], i , j}); //storing [height, row, col]
             }
         }
-        Collections.sort(cells,(a,b)->a[0]-b[0]);
+        Collections.sort(cells,(a,b)->a[0]-b[0]); // sorts them by height
         boolean[][] active = new boolean[n][n];
         int[] dr = {-1,0, 1,0};
         int[] dc = {0,1,0,-1};
@@ -22,7 +22,7 @@ public class swinInRisingWater {
             int row = cell[1];
             int col = cell[2];
 
-            active[row][col] = true;
+            active[row][col] = true; /* The water level has now reached this height, so this cell can be used.*/
 
             int nodeNo = row*n+col;
             for(int i =0; i<4; i++){
@@ -30,11 +30,11 @@ public class swinInRisingWater {
                 int ncol = col + dc[i];
 
                 if(nrow>=0 &&  nrow<n && ncol>= 0 &&ncol<n && active[nrow][ncol]){
-                    int adjNode = nrow*n+ncol;
+                    int adjNode = nrow*n+ncol; // if neighbours are already activated then union them
                     ds.UnionBySize(nodeNo, adjNode);
                 }
             }
-            if(ds.findUPar(0) == ds.findUPar(n*n-1)){
+            if(ds.findUPar(0) == ds.findUPar(n*n-1)){ // n*n-1 is basically n-1, n-1
                 return height;
             }
         }
