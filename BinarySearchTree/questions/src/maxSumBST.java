@@ -13,6 +13,10 @@ public class maxSumBST {
         }
     }
     int ans = 0;
+    public int maxSumBST(TreeNode root){
+        dfs(root);
+        return ans;
+    }
     private NodeValue dfs(TreeNode root){
         if(root == null){
             return new NodeValue(Integer.MAX_VALUE, Integer.MIN_VALUE, 0);
@@ -22,7 +26,7 @@ public class maxSumBST {
         if(left.maxNode<root.val && root.val<right.minNode){
             int currSum = left.sum+right.sum+root.val;
             ans = Math.max(ans,currSum);
-            return new NodeValue(
+            return new NodeValue( //sends info to the parent, flows upward
                     Math.min(root.val, left.minNode),
                     Math.max(root.val, right.maxNode),
                     currSum);
@@ -30,8 +34,5 @@ public class maxSumBST {
         //invalid BST
         return new NodeValue(Integer.MIN_VALUE, Integer.MAX_VALUE,0);
     }
-    public int maxSumBST(TreeNode root){
-        dfs(root);
-        return ans;
-    }
+
 }

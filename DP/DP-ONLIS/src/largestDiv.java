@@ -1,6 +1,8 @@
 //https://leetcode.com/problems/largest-divisible-subset/
 import java.util.*;
-
+/*helper() decides what the best answer CAN be.
+while loop figures out WHICH numbers actually make that answer.
+ */
 public class largestDiv {
     public List<Integer> largestDivisibleSubset(int[] nums){
         int n = nums.length;
@@ -16,7 +18,7 @@ public class largestDiv {
         while(ind<n){
             int notTake = helper(ind+1, prevInd, nums, dp);
             int take = -1;
-            if(prevInd == -1 || nums[ind]%nums[prevInd] == 0){
+            if(prevInd == -1 || nums[ind]%nums[prevInd] == 0){ // prevInd == -1 means there is no previous number!!!
                 take = 1+ helper(ind+1, ind, nums, dp);
             }
             if(take>=notTake){

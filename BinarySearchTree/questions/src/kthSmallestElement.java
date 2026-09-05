@@ -2,6 +2,7 @@
 import java.util.*;
 import imp3.TreeNode;
 // inorder traverse karde isme jo usme sabse k hoga vahi answer hai
+//logic : because in BST inorder gives the answer sorted
 public class kthSmallestElement {
     int count = 0;
     int result = -1;

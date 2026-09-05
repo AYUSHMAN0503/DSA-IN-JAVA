@@ -47,6 +47,26 @@ public class medianOfTwoSorted {
 
         return 0.0; // fallback for invalid inputs (should never hit this for valid input)
     }
+    // this one below is brute one, read the upper one for interviews, lower one for coding oa's since its easier
+    public double findMedianSortedArraysBrute(int[] nums1, int[] nums2){
+        int n = nums1.length;
+        int m = nums2.length;
+        int[] merged = new int[n+m];
+        for(int i =0; i<n; i++){
+            merged[i] = nums1[i];
+        }
+        for(int i =0; i<m; i++){
+            merged[n+i] = nums2[i];
+        }
+        Arrays.sort(merged);
+        int total = merged.length;
+        if(total%2 == 1){
+            return merged[total/2];
+        }
+        int mid1= merged[total/2 -1];
+        int mid2 = merged[total/2];
+        return (mid1+mid2) / 2.0;
+    }
     public static void main(String[] args) {
         medianOfTwoSorted sol = new medianOfTwoSorted();
         int[] nums1 = {1,3};

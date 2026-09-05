@@ -1,4 +1,4 @@
-// O n log n
+// O log n
 public class timesRotated {
     public int rotated(int[] nums){
         int start = 0;
