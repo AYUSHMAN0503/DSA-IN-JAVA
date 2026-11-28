@@ -8,22 +8,28 @@ public class largestRectInHistogram {
         Stack<Integer> stack = new Stack<>();
         int[] leftSmall= new int[n];
         int[] rightSmall = new int[n];
-        for (int i = 0; i < n; i++) {
+        for (int i = 0; i < n; i++) { // lse/pse
             while(!stack.isEmpty() && heights[stack.peek()]>= heights[i]){
                 stack.pop();
             }
-            if(stack.isEmpty()) leftSmall[i] = 0;
-            else leftSmall[i] = stack.peek()+1; //boundary
+            if(stack.isEmpty()) {
+                leftSmall[i] = 0;
+            } else {
+                leftSmall[i] = stack.peek()+1; //boundary
+            }
             stack.push(i);
         }
         stack.clear();
-        //right smaller
+        //rse/nse
         for (int i = n-1; i >=0 ; i--) {
             while(!stack.isEmpty() && heights[stack.peek()]>= heights[i]){
                 stack.pop();
             }
-            if(stack.empty()) rightSmall[i] = n-1;
-            else rightSmall[i] = stack.peek()-1; //boudnary
+            if(stack.empty()) {
+                rightSmall[i] = n-1;
+            } else {
+                rightSmall[i] = stack.peek()-1; //boudnary
+            }
             stack.push(i);
         }
         int maximum = 0; // particular element ka maximum nikalega

@@ -1,7 +1,7 @@
 //https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/description/
 
 
-//O(n log n)
+//O( log n)
 public class minimum {
     public int findMin(int[] nums){
         int start = 0;
