@@ -3,7 +3,37 @@
 Longest Common Substring asks for the best matching consecutive sequence ending at any pair of positions, so you need to consider every (i,j) endpoint.*/
 
 
+import java.util.Arrays;
+
 public class longestCommonSubstring {
+    public int longestCommonSubstr(String s1, String s2) {
+        int n = s1.length();
+        int m = s2.length();
+        int[][] dp = new int[n][m];
+        for(int[] row : dp) {
+            Arrays.fill(row, -1);
+        }
+        int maxi = 0;
+        for(int i = 0; i < n; i++) {
+            for(int j = 0; j < m; j++) {
+                maxi = Math.max(maxi, logic(i, j, s1, s2, dp));
+            }
+        }
+        return maxi;
+    }
+
+    static int logic(int i, int j, String s1, String s2, int[][] dp) {
+        if(i < 0 || j < 0) {
+            return 0;
+        }
+        if(dp[i][j] != -1) {
+            return dp[i][j];
+        }
+        if(s1.charAt(i) == s2.charAt(j)) {
+            return dp[i][j] = 1 + logic(i-1, j-1, s1, s2, dp);
+        }
+        return dp[i][j] = 0;
+    }
     public int longestCommonSubstrTabu(String s1, String s2) {
         int n = s1.length();
         int m = s2.length();

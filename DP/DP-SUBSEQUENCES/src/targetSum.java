@@ -7,7 +7,6 @@ public class  targetSum {
         int n = nums.length;
         int totalSum = 0; // find total sum of all nums in the array
         for(int num:nums) totalSum+= num;
-
         //edge cases
         if(totalSum - target < 0) return 0;
         if((totalSum - target) %2 != 0) return 0;
